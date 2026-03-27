@@ -6,7 +6,7 @@ namespace roditel_rabochie
 {
     internal class Manager: Employee
     {
-        protected double HourlyRate; // стоимость часа
+        protected double HourlyRate; 
 
         public double hourlyRate
         {
@@ -20,7 +20,7 @@ namespace roditel_rabochie
             set => WorkHours = value;
         }
 
-        // Конструктор без параметров
+       
         public Manager() : base()
         {
             HourlyRate = 0;
@@ -29,7 +29,7 @@ namespace roditel_rabochie
             Console.WriteLine("Конструктор Manager без параметров");
         }
 
-        // Конструктор с параметрами
+        
         public Manager(string fio, DateTime data, double HourlyRate, DateTime EmploymentDate)
             : base(fio, data, 0, EmploymentDate)
         {
@@ -38,28 +38,21 @@ namespace roditel_rabochie
         }
 
         // Метод для расчета зарплаты по отработанным часам
-        public double CalculateSalary(int hoursWorked)
-        {
-            return HourlyRate * hoursWorked;
-        }
 
-        // Переопределение метода получения зарплаты
         public override double GetSalary()
         {
-            // Здесь можно реализовать логику по умолчанию
-            // Например, считать, что менеджер отработал 160 часов в месяц
-            return CalculateSalary(160);
+            return SetWorkHours(160);
         }
 
-        // Перегруженный метод для получения зарплаты за конкретное количество часов
-        public double GetSalary(int hoursWorked)
+        
+        public double GetSalary(int hours)
         {
-            return CalculateSalary(hoursWorked);
+            return SetWorkHours(hours);
         }
 
-        public void SetWorkHours(int hours)
+        public double SetWorkHours(int hours)
         {
-            
+            return HourlyRate * hours;
         }
         public override string ToString()
         {

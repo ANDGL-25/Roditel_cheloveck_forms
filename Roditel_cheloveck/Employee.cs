@@ -6,8 +6,8 @@ namespace roditel_rabochie
 {
     internal class Employee: Cheloveck
     {
-            protected double Salary;           // зарплата
-            protected DateTime EmploymentDate; // дата трудоустройства
+            protected double Salary;           
+            protected DateTime EmploymentDate;
 
             public double salary
             {
@@ -21,7 +21,7 @@ namespace roditel_rabochie
                 set => EmploymentDate = value;
             }
 
-            // Конструктор без параметров
+            
             public Employee() : base()
             {
                 this.Salary = 0;
@@ -29,7 +29,7 @@ namespace roditel_rabochie
                 Console.WriteLine("Конструктор Employee без параметров");
             }
 
-            // Конструктор с параметрами
+            
             public Employee(string fio, DateTime data, double Salary, DateTime EmploymentDate)
                 : base(fio, data)
             {
@@ -38,7 +38,7 @@ namespace roditel_rabochie
                 Console.WriteLine("Конструктор Employee с параметрами");
             }
 
-            // Реализация метода получения зарплаты
+            
             public override double GetSalary()
             {
                 return Salary;

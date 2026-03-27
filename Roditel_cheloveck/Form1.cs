@@ -30,7 +30,7 @@ namespace Roditel_cheloveck
 
         private void radioButton1_CheckedChanged(object sender, EventArgs e)
         {
-            panel1.Enabled = !radioButton_Manager.Checked;
+            panel1.Enabled = radioButton_Manager.Checked;
             label_Salary_manager.Enabled = (radioButton_Manager.Checked);
             textBox_Salary_manager.Enabled = (radioButton_Manager.Checked);
         }

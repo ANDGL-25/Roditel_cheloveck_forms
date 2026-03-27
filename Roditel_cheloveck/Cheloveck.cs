@@ -23,9 +23,7 @@ namespace roditel_rabochie
             Console.WriteLine("Конструктор Person без параметров");
         }
 
-        /// <summary>
-        /// Возвращает возраст человека
-        /// </summary>
+
         public int GetAge()
         {
             DateTime today = DateTime.Today;
